@@ -2,7 +2,7 @@
 
 [Getting Started](Getting-Started)
 
-[Usage](usage.md)
+[Usage](Usage)
 
 [Contributing](../.github/contributing.md)
 
