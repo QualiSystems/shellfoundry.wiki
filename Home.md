@@ -1,6 +1,6 @@
 # Table of Contents
 
-[Getting Started](getting_started.md)
+[Getting Started](Getting-Started)
 
 [Usage](usage.md)
 
