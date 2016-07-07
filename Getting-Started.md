@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Installation
 
 **shellfoundry** requires Python 2.7 to be installed on your machine. If you don't have Python installed, please refer to
