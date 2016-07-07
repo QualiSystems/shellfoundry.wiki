@@ -27,4 +27,4 @@ To show the help for a specific command add the *--help* flag. For example, show
 $ shellfoundry new --help
 ```
 
-Return to [Table of Contents](readme.md)
+Return to [Table of Contents](.)
