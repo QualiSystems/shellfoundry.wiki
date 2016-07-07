@@ -1,1 +1,1 @@
-                                          Powered by [Quali](http://www.quali.com)
+Powered by http://www.Quali.com
