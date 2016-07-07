@@ -4,6 +4,6 @@
 
 [Usage](Usage)
 
-[Contributing](../.github/contributing.md)
+[Contributing](Contributing)
 
-[Credits](credits.md)
+[Credits](Credits)
