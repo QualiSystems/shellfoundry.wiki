@@ -51,4 +51,4 @@ The shell package can be installed into CloudShell using the *install* command. 
 $ shellfoundry install
 ```
 
-Return to [Table of Contents](readme.md)
+Return to [Table of Contents](.)
