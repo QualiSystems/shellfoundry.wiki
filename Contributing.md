@@ -64,4 +64,4 @@ with a docstring, and add the feature to the list in [Usage](usage.md]
 3. The pull request should support for Python 2.7. Check https://travis-ci.org/QualiSystems/shellfoundry and make sure that the tests pass for all supported Python versions.
 
 
-Return to [Table of Contents](readme.md)
+Return to [Table of Contents](.)
