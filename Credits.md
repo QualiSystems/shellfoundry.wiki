@@ -5,4 +5,4 @@ Development of **shellfoundry** would not have been possible without the open so
 - **click** [http://click.pocoo.org/5/](http://click.pocoo.org/5/)
 - **pyyaml** [http://pyyaml.org/](http://pyyaml.org/)
 
-Return to [Table of Contents](readme.md)
+Return to [Table of Contents](.)
